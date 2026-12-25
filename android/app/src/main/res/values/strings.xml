@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">TILOUIS RUINER</string>
+    <string name="title_activity_main">TILOUIS RUINER</string>
+    <string name="package_name">com.tilouis.ruiner</string>
+    <string name="custom_url_scheme">com.tilouis.ruiner</string>
+</resources>

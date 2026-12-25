@@ -1,0 +1,23 @@
+{
+  "name": "tilouis-ruiner",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0"
+  },
+  "keywords": [],
+  "type": "module",
+  "dependencies": {
+    "@capacitor/android": "^9.2.1",
+    "@capacitor/core": "^9.2.1",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^9.2.1",
+    "vite": "^8.4.6"
+  }
+}
